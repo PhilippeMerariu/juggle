@@ -1,5 +1,3 @@
-"""JSON API routes. Handlers are thin: parse the request, call a service, return data."""
-
 import re
 
 from . import __version__, auth

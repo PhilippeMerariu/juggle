@@ -1,5 +1,3 @@
-"""HTTP server: serves the JSON API under /api/ and the static frontend for everything else."""
-
 import json
 import logging
 import mimetypes

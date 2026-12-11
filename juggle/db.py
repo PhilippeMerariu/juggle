@@ -1,5 +1,3 @@
-"""SQLite connection handling and a minimal, append-only migration runner."""
-
 import os
 import re
 import sqlite3

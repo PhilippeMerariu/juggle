@@ -1,5 +1,3 @@
-"""Business logic. Every function takes a sqlite3 connection and the acting user's id."""
-
 import datetime
 
 

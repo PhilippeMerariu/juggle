@@ -1,5 +1,3 @@
-// Hash-based router and app bootstrap.
-
 import { api } from './api.js';
 import { html, render, toast } from './util.js';
 import * as dashboard from './views/dashboard.js';

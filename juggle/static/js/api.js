@@ -1,5 +1,3 @@
-// Thin wrapper around fetch for the Juggle JSON API.
-
 export class ApiError extends Error {
   constructor(status, error) {
     super(error?.message || `Request failed (${status})`);

@@ -1,5 +1,3 @@
-"""Small helpers for validating JSON input. They collect errors per field."""
-
 import datetime
 import re
 

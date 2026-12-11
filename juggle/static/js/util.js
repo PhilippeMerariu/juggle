@@ -1,5 +1,3 @@
-// Shared helpers: safe HTML templating, formatting and small UI utilities.
-
 export class SafeHtml {
   constructor(value) { this.value = value; }
   toString() { return this.value; }

@@ -1,5 +1,3 @@
-"""Start Juggle: `python3 -m juggle` runs the local server and opens the browser."""
-
 import argparse
 import logging
 import threading

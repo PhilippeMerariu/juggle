@@ -1,5 +1,3 @@
-"""End-to-end tests against a real server on a random port."""
-
 import json
 import os
 import tempfile

@@ -1,6 +1,3 @@
-"""Domain errors raised by services and translated to HTTP responses by the server."""
-
-
 class AppError(Exception):
     status = 500
     code = "internal_error"
